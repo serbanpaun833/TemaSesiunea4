@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Hapiflix_Master_Suite" verbose="2">
+
+
+    <test name="External_Sites_Tests">
+        <classes>
+            <class name="LoginHerokuAppTests" />
+            <class name="ComplexFormTests" />
+        </classes>
+    </test>
+
+    <test name="Hapiflix_Application_Tests">
+        <groups>
+            <run>
+                <include name="regression" />
+                <include name="smoke" />
+            </run>
+        </groups>
+        <classes>
+            <class name="UserJourneyTests" />
+        </classes>
+    </test>
+</suite>
+
